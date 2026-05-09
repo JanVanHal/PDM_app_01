@@ -1,0 +1,21 @@
+{
+"name": "Porsche Dossier Manager",
+"short_name": "PDM",
+"description": "Beheer Porsche Assistance dossiers eenvoudig op elk apparaat.",
+"start_url": "index.html",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#e03131",
+"icons": [
+{
+"src": "https://via.placeholder.com/192/e03131/ffffff?text=PDM",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "https://via.placeholder.com/512/e03131/ffffff?text=PDM",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
+}
